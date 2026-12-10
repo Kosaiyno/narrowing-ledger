@@ -1,0 +1,8 @@
+{
+  "project": "Narrowing Authorization Ledger",
+  "network": "GenLayer StudioNet",
+  "networkKey": "studionet",
+  "chainId": 61999,
+  "explorerUrl": "https://explorer-studio.genlayer.com",
+  "fixtureBase": ""
+}

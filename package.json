@@ -1,0 +1,16 @@
+{
+  "name": "narrowing-ledger",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Narrowing Authorization Ledger — GenLayer Intelligent Contract",
+  "scripts": {
+    "deploy:preflight": "node scripts/deploy.js --preflight",
+    "deploy": "node scripts/deploy.js",
+    "demo": "node scripts/run_demo.js",
+    "proof": "node scripts/proof.js"
+  },
+  "dependencies": {
+    "genlayer-js": "2.2.0",
+    "viem": "^2.21.0"
+  }
+}
