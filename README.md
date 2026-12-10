@@ -154,8 +154,8 @@ Result: **12/12 cases as expected**, **35/35 transactions `FINALIZED` with
 submissions were refused during fee estimation, before any transaction was sent;
 their on-chain state is unchanged.
 
-Full data: `deploy/demo_results.json` (local, generated) and the summary in
-`deploy/proof.json`.
+Full data: `deploy/demo_results.json` (every case, transaction hash and status)
+and `deploy/run_summary.json`, with the summary also in `deploy/proof.json`.
 
 ## Proof and version pins
 

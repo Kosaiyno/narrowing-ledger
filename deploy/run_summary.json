@@ -1,0 +1,9 @@
+{
+  "cases": 12,
+  "transactions": 35,
+  "finalized": 35,
+  "errors": 0,
+  "onchainRejections": 0,
+  "deterministicRejections": 4,
+  "updatedAt": "2026-12-10T14:33:37.459Z"
+}

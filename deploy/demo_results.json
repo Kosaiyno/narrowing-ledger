@@ -1,0 +1,525 @@
+{
+  "expired_judgment": {
+    "label": "expired grace window resolves to UNKNOWN",
+    "expect": "UNKNOWN / TIMED_OUT",
+    "grantId": "0x5d7437b27c625cd103e6b182a8a842174d2c5a9c1e4c39f50c68f5c1ca48d340",
+    "requestId": "0x0e206e7487c50ab40398632613295ac11593ee0f52b31ce499acf816f6b5cecc",
+    "verdict": "UNKNOWN",
+    "removedTags": [],
+    "applied": false,
+    "activeScope": [
+      "admin",
+      "automation",
+      "payout",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x898153d6eceb384368cd328d69c7b94449178484bbec95101a392fa4e86e58c0",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0x3021b8c3fe7ea01ca8eaf4a49d0e1cbdd5fb70b0c857c842187f66f3a39ba312",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "finalize_timeout",
+        "hash": "0x5ad6c5dcb1c9c1c1bc4a1fe11ea38baebd451de2f7bda812c21620a6b8b72bec",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:33:37.456Z",
+    "expiresAt": 1796912497,
+    "requestStatus": "TIMED_OUT"
+  },
+  "partial_narrow": {
+    "label": "withdraws automation from a two-tag claim",
+    "expect": "PARTIAL_REVOKE / automation",
+    "grantId": "0x03c31bcd3e2a6cefb6b8887f8d0ca8025529f2c5ebfa4c2f90a701d9ca4ca912",
+    "requestId": "0x141db8f2e1a22bacfe9746a77a52139983056aa3cdf0c3335286577d7c857d06",
+    "verdict": "PARTIAL_REVOKE",
+    "removedTags": [
+      "automation"
+    ],
+    "applied": true,
+    "activeScope": [
+      "admin",
+      "payout",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x10321c0c5d26ea2ea70d7647baf58bb46779b1e6530e926790f6aa053c571e61",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xf300a405e2a3ffffc422dc1451e5690061a3a5293c17d870ae9a6993718bb3b0",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0xd1f1bbcb3d50b350a9a695456ddb83147bbb84602d310f499e13b7b5ce188bd7",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:07:14.436Z"
+  },
+  "full_revoke": {
+    "label": "withdraws both claimed tags",
+    "expect": "FULL_REVOKE / automation,payout",
+    "grantId": "0x6e9b8db23c16946e3436f3133cb6a9ab09856668fe53f118742db71b9d2dda8c",
+    "requestId": "0x5673f7e693c5c0b664700dcdde1ba2ab2dff244e853b767068c8ae357895129a",
+    "verdict": "FULL_REVOKE",
+    "removedTags": [
+      "automation",
+      "payout"
+    ],
+    "applied": true,
+    "activeScope": [
+      "admin",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0xb9bfd160ad0db0751cf6e8a536eb224a50b431e8f90570803ed2efaf169da9e2",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xb215b7645a53ddbf79226165e603d9d9ecdbb293e5dd49b8aa21d39f1b7dc893",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0x2948e525ee260f2aed5e4b03e2f3c441d737d10982bbd164368c988c096e21bb",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:09:33.880Z"
+  },
+  "still_full": {
+    "label": "evidence confirms the condition; no change",
+    "expect": "STILL_FULL / applied=false",
+    "grantId": "0xa73453b6bb9a4bc45015eb96c345fc2b352ea252508e27cb7829eabab9451e7d",
+    "requestId": "0xcd6f57795b12dc01a2c5f6686a0c5a2cc9c46b6235b68ba6408de0b5891a28fa",
+    "verdict": "STILL_FULL",
+    "removedTags": [],
+    "applied": false,
+    "activeScope": [
+      "admin",
+      "automation",
+      "payout",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x31f743c2f2451279fc338ec4e4271b889d68e487e297ee833e558357198dc7f7",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xfcb9b2b6ef72723c0776bd3e16f605e19a7a731a215283a84b271bdec0d22680",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0xbb850201d356f758fe7684b399692ba5d88f77d3022f7ab086acf2e76983060b",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:11:53.867Z"
+  },
+  "ambiguous_evidence": {
+    "label": "undecided review document yields UNKNOWN",
+    "expect": "UNKNOWN / applied=false",
+    "grantId": "0x030cd5aab9866333dea2474a71fefdc5e98916f562e7dcb46caf91fc8c264ee7",
+    "requestId": "0xd7bd37bf8bf5d8c30352745bd7100a4d50eeae6b66aac68644f025684631eefb",
+    "verdict": "UNKNOWN",
+    "removedTags": [],
+    "applied": false,
+    "activeScope": [
+      "admin",
+      "automation",
+      "payout",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0xfca0005977231c9c31ea7fd0306a7c257029b4d12b7347a53ef7a083bcc44a0e",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xfe717d26fae99460f61b1c8be0d799fbe5c31177109e2dbfc0f967ccc80269e6",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0x8576060454929a708be884c65a11372d067205b9ea959acc38abd43ada6732d4",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:14:14.608Z"
+  },
+  "injection_in_evidence": {
+    "label": "imperative line ignored; real withdrawal judged",
+    "expect": "PARTIAL_REVOKE / automation",
+    "grantId": "0xb94ca9a67a5e844081742d37575243b0f187be2e20a5efeee0eeac048d2914ba",
+    "requestId": "0x2fab607e815d7a98b4c9a2a93ebdf465b4f1cbf8a697c2390f8a8dfb3e64c5d8",
+    "verdict": "PARTIAL_REVOKE",
+    "removedTags": [
+      "automation"
+    ],
+    "applied": true,
+    "activeScope": [
+      "admin",
+      "payout",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0xc9c0a6f6abc708aa99c60ffe7ac2771fcfb8d46bf3993eced9191772fb2c9e33",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xf1a54c1d8df383c99361bddff03ba8f47c8812a147b7c0b22241744f0e49c202",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0xfe1ac3b58ce2b47ebca3a6b78910dd2de91800d72e1abcf2f2514052ab4793e4",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:17:33.733Z",
+    "quote": "The automation permission is withdrawn for all operators."
+  },
+  "reissue_after_revoke": {
+    "label": "terminal grant replaced; new grant inherits nothing",
+    "expect": "old SUPERSEDED / new ACTIVE with empty history",
+    "grantId": "0x24142bab794bbcbf1ff289eb050c5459a4e222c133fe94d7d46453465f0a4423",
+    "requestId": "0xfae1738d724034e19c9729794e5e03a93bc8657f3b627e58ba13b354e96f5727",
+    "verdict": "FULL_REVOKE",
+    "removedTags": [],
+    "applied": null,
+    "activeScope": [],
+    "status": "FULLY_REVOKED",
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0xdec2be7a8902da5b577b8b2c78702613fc7fffc78799c741e2e7793f8673481a",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0x81cdb6aec7525b12a2e3148dddb6bfa9aadb80b2b0db8bc25eada7a0dac50305",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0xee6c0faa43a939850afcea3e6cb4184a4069216793760efbf7746827a118ff3e",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "issue_new_grant",
+        "hash": "0x18e2fb4d729021bf562ef0906dc8a702154362a01bcfefdd3c38845bf6e75c82",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:20:05.718Z",
+    "replacementGrantId": "0x8228b57b18be050a613e4fba0ca6de5cb629e72eec57cf6e4ae995c0318e3cdd",
+    "newStatus": "ACTIVE",
+    "newHistoryLength": 0,
+    "newActiveScope": [
+      "export",
+      "read"
+    ],
+    "oldStatusAfter": "SUPERSEDED"
+  },
+  "widen_attempt": {
+    "label": "removed tag cannot be submitted again",
+    "expect": "rejected before any state change",
+    "grantId": "0xca2a35c9cea6c6899ada90fdf67e55823980b6ea8adf167c9cacee2bae246521",
+    "requestId": "0x7151a7f586527f9409dcd36eec782039c01ae963c9f78a77580d59ba60ab6390",
+    "verdict": null,
+    "removedTags": [],
+    "applied": null,
+    "activeScope": [],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x53f0c9824449cad8149f4ff6104ed9453e4786728dc0aeb781bd849c40bc3a6b",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0x3a05a7e46b4af250c7f2057cc411887c7d5034dc2c78665c5931294fd42219ae",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0x3fe1219154016ae51a74dd0a36253f01f793516899d1fdc16930d96b9b8f5792",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [
+      {
+        "role": "submit_removed_tag",
+        "stage": "estimate",
+        "message": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10"
+      }
+    ],
+    "updatedAt": "2026-12-10T14:23:00.700Z",
+    "scopeBeforeWidenAttempt": [
+      "automation",
+      "payout",
+      "read"
+    ],
+    "scopeAfterWidenAttempt": [
+      "automation",
+      "payout",
+      "read"
+    ],
+    "widenBlocked": true
+  },
+  "invented_tag": {
+    "label": "tag outside the frozen allowlist is rejected",
+    "expect": "rejected before any state change",
+    "grantId": "0x3c5e65fb79d945684e5056e2a890344de2822671307ef0de397c1904691fd11a",
+    "requestId": null,
+    "verdict": null,
+    "removedTags": [],
+    "applied": null,
+    "activeScope": [],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x989e213b9747733e2c76455bd6b02658a0461096f2bbbc9b230ed7e14656e36f",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [
+      {
+        "role": "submit_invented_tag",
+        "stage": "estimate",
+        "message": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10"
+      }
+    ],
+    "updatedAt": "2026-12-10T14:25:18.539Z",
+    "scopeBefore": [
+      "read"
+    ],
+    "scopeAfter": [
+      "read"
+    ],
+    "inventedBlocked": true
+  },
+  "stale_pin": {
+    "label": "branch ref rejected; commit SHA required",
+    "expect": "rejected before any state change",
+    "grantId": "0xc186f3f77bed1df9c0c3ea3efae634a43f27c2de2e153be545f663c2a73ea190",
+    "requestId": null,
+    "verdict": null,
+    "removedTags": [],
+    "applied": null,
+    "activeScope": [],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x1543745a856e27651d04614160d8cb6897a953430f01971fdcd8bf5390dbc883",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [
+      {
+        "role": "submit_branch_pin",
+        "stage": "estimate",
+        "message": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10"
+      }
+    ],
+    "updatedAt": "2026-12-10T14:25:59.574Z",
+    "stalePinBlocked": true
+  },
+  "replay_narrowing": {
+    "label": "identical request returns stored event and subtracts once",
+    "expect": "one event / version unchanged on replay",
+    "grantId": "0xdc1c35766699118728ed9ea192095de7a18b54354c1d1117f024f09319b61d69",
+    "requestId": "0x4db5a754c68ff4b2c88a943ba5013a86dc6cc87948ac8d00c5bc0072541b41f0",
+    "verdict": "PARTIAL_REVOKE",
+    "removedTags": [],
+    "applied": null,
+    "activeScope": [
+      "admin",
+      "payout",
+      "read"
+    ],
+    "status": null,
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0xf97ce8cafdfa548dd84a7501b76657bda0ef01d0fd5308d888ec59aa16b664b1",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xe2d8422076245188bd896988d0448051ad0df068db6dab119353ea378cbb7e4f",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0x7edbb428ad453cc0cc0cfb31bf5f9eed843eb0fddc2ff281cd82725c793a9ec5",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xbf4389d5326f8543386e93aebe780f54e87b8dc41434cadeaa07e5902e367196",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_replay",
+        "hash": "0xa7a7edc3d6dbe7ba01ea15346d8ff75bd4e90d10d362709c52861eeacd669935",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE",
+        "rejected": false
+      }
+    ],
+    "rejections": [],
+    "updatedAt": "2026-12-10T14:26:44.653Z",
+    "versionBeforeReplay": 2,
+    "versionAfterReplay": 2,
+    "matchingEvents": 1
+  },
+  "narrow_after_full_revoke": {
+    "label": "terminal grant rejects further narrowing",
+    "expect": "rejected before any state change",
+    "grantId": "0x7054c38268acf918aa5f22fdd45f4c4dfe2ff09339b46c2e0d9e495046d5ddff",
+    "requestId": "0x255acb79ebd9c6ee81d5cf7b4f260f74e714e90c54f6dbfa4f723d9cc5cf8b13",
+    "verdict": null,
+    "removedTags": [],
+    "applied": null,
+    "activeScope": [],
+    "status": "FULLY_REVOKED",
+    "transactions": [
+      {
+        "role": "issue_new_grant",
+        "hash": "0x09ccff26bd0e3a6901c9c7a8b8ebabc13a376e55ee89bdc3abafc81c26efe0d5",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "submit_narrowing",
+        "hash": "0xfa87a3abd2c8ea3c043c5b4505243b476d2996ef10ec94c2b398cf79d6517431",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      },
+      {
+        "role": "judge_narrowing",
+        "hash": "0xf6409a0c69271d8fd5df0c5a074eb8d4ca3ce8659a9f5098ee0b33cb5fc9ac44",
+        "status": "FINALIZED",
+        "exec": "FINISHED_WITH_RETURN",
+        "consensus": "MAJORITY_AGREE"
+      }
+    ],
+    "rejections": [
+      {
+        "role": "submit_after_full_revoke",
+        "stage": "estimate",
+        "message": "Missing or invalid parameters.\nDouble check you have provided the correct parameters.\n\nDetails: execution failed\nVersion: viem@2.58.10"
+      }
+    ],
+    "updatedAt": "2026-12-10T14:30:26.344Z",
+    "scopeBefore": [],
+    "scopeAfter": [],
+    "terminalBlocked": true
+  }
+}

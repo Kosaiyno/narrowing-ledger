@@ -1,8 +1,16 @@
 {
   "project": "Narrowing Authorization Ledger",
-  "network": "GenLayer StudioNet",
+  "network": "Genlayer Studio Network",
   "networkKey": "studionet",
   "chainId": 61999,
   "explorerUrl": "https://explorer-studio.genlayer.com",
-  "fixtureBase": ""
+  "fixtureBase": "https://raw.githubusercontent.com/Kosaiyno/narrowing-ledger/19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+  "fixtureCommit": "19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+  "NarrowingLedger": {
+    "address": "0x1B155bA953BBdBB2f8796Ecb28E72bDbCC14736e",
+    "deployTx": "0xbfa358a528ccd55f7760d97601bf5b44286e23d0cfd3aeef6bb92ee3f9bb2c55",
+    "status": "FINALIZED",
+    "exec": "FINISHED_WITH_RETURN",
+    "consensus": "MAJORITY_AGREE"
+  }
 }
