@@ -1,0 +1,48 @@
+{
+  "project": "Narrowing Authorization Ledger",
+  "network": "Genlayer Studio Network",
+  "networkKey": "studionet",
+  "chainId": 61999,
+  "explorerUrl": "https://explorer-studio.genlayer.com",
+  "contractUrl": "https://explorer-studio.genlayer.com/address/0x1B155bA953BBdBB2f8796Ecb28E72bDbCC14736e",
+  "generatedAt": "2026-12-10T14:47:57.793Z",
+  "deploymentCommit": "19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+  "proofCommit": "19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+  "fixtureBase": "https://raw.githubusercontent.com/Kosaiyno/narrowing-ledger/19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+  "fixtureCommit": "19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+  "contracts": [
+    {
+      "name": "NarrowingLedger",
+      "address": "0x1B155bA953BBdBB2f8796Ecb28E72bDbCC14736e",
+      "sourceFile": "contracts/narrowing_ledger.py",
+      "deployedByteSize": 31223,
+      "localByteSize": 31223,
+      "deployedSha256": "7f787a23d1883b7ce433fb696786c2021edb100ced68b8c6fdcc976fb7c011ce",
+      "localSha256": "7f787a23d1883b7ce433fb696786c2021edb100ced68b8c6fdcc976fb7c011ce",
+      "byteParity": true,
+      "genvmRunner": "1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+      "sourceLastCommit": "19cf1d8a72048f6d459ae355e2e28bb9f19e778a",
+      "deployTx": "0xbfa358a528ccd55f7760d97601bf5b44286e23d0cfd3aeef6bb92ee3f9bb2c55",
+      "deployStatus": "FINALIZED",
+      "deployConsensus": "MAJORITY_AGREE"
+    }
+  ],
+  "runtime": {
+    "runner": "py-genlayer",
+    "hash": "1jb45aa8ynh2a9c9xn3b7qqh8sm5q93hwfp7jqmwsfhh8jpz09h6",
+    "version": "GenVM Python SDK v0.2.1 series (runner hash content-addressed)"
+  },
+  "sdks": {
+    "genlayerJs": "2.2.0",
+    "genlayerPy": "not a dependency of this repo; the contract runtime is the py-genlayer runner pinned above"
+  },
+  "demo": {
+    "cases": 12,
+    "transactions": 35,
+    "finalized": 35,
+    "errors": 0,
+    "onchainRejections": 0,
+    "deterministicRejections": 4,
+    "updatedAt": "2026-12-10T14:33:37.459Z"
+  }
+}
